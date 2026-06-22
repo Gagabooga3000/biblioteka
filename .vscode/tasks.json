@@ -1,0 +1,8 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {"label":"restore","command":"dotnet","type":"process","args":["restore"],"problemMatcher":"$msCompile"},
+    {"label":"build","command":"dotnet","type":"process","args":["build","src/CoffeeDarkMatterIS/CoffeeDarkMatterIS.csproj"],"group":"build","problemMatcher":"$msCompile"},
+    {"label":"run","command":"dotnet","type":"process","args":["run","--project","src/CoffeeDarkMatterIS/CoffeeDarkMatterIS.csproj"],"group":"test","problemMatcher":"$msCompile"}
+  ]
+}

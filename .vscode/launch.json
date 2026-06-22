@@ -1,0 +1,6 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name":"Run CoffeeDarkMatterIS","type":"coreclr","request":"launch","preLaunchTask":"build","program":"${workspaceFolder}/src/CoffeeDarkMatterIS/bin/Debug/net8.0-windows/CoffeeDarkMatterIS.exe","cwd":"${workspaceFolder}/src/CoffeeDarkMatterIS","console":"internalConsole"}
+  ]
+}

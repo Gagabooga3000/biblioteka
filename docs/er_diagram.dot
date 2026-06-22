@@ -1,0 +1,16 @@
+digraph G {
+rankdir=LR;
+node [shape=record, fontname="DejaVu Sans", fontsize=10];
+Customers [label="{Customers|PK Id\lName\lInn\lAddress\lPhone\lIsSalesman\lIsBuyer\l}"];
+Products [label="{Products|PK Id\lName UQ\lUnit\lSalePrice\l}"];
+Materials [label="{Materials|PK Id\lName UQ\lUnit\lPrice\l}"];
+ProductMaterials [label="{ProductMaterials|PK ProductId FK\lPK MaterialId FK\lConsumptionRate\l}"];
+Orders [label="{Orders|PK Id\lOrderNumber UQ\lOrderDate\lSalesmanId FK\lBuyerId FK\l}"];
+OrderItems [label="{OrderItems|PK Id\lOrderId FK\lProductId FK\lQuantity\lUnit\lSalePrice\l}"];
+Users [label="{Users|PK Id\lLogin UQ\lPassword\lFullName\lRole\lIsBlocked\lFailedAttempts\lCreatedAt\l}"];
+Customers -> Orders [label="SalesmanId/BuyerId"];
+Orders -> OrderItems [label="1:N"];
+Products -> OrderItems [label="1:N"];
+Products -> ProductMaterials [label="1:N"];
+Materials -> ProductMaterials [label="1:N"];
+}
